@@ -1,0 +1,11 @@
+# oh-my-claudecode 运行时状态
+.omc/
+
+# Node / 依赖
+node_modules/
+*.log
+
+# OS
+.DS_Store
+
+# 各 mod 的 .claude-plugin/types/ 脚手架类型定义由各自目录内的 .gitignore（内容为 `*`）排除，无需在此再列。
